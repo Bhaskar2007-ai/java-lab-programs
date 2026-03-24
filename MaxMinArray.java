@@ -1,0 +1,25 @@
+import java.util.*;
+class MaxMinArray
+{
+   public static void main(String[] args)
+   {
+          Scanner sc = new Scanner(System.in);
+	  System.out.println("Enter Array Size");
+          int n=sc.nextInt();//array size
+	  System.out.println("Enter Array elements");
+	  int arr[]=new int[n];//syntax to read elements dynamically
+ 	  for(int i = 0;i<n;i++)
+	{
+		arr[i]=sc.nextInt();
+	}
+          int max = arr[0];
+          int min = arr[0];
+          for(int i = 1;i<n;i++)
+              if(arr[i]>max)
+                max=arr[i];
+              else if(arr[i]<min)
+                min=arr[i];
+          System.out.println("Maximum element: " + max);
+          System.out.println("Minimum element: " + min); 
+   }
+}
